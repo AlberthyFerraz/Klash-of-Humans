@@ -1,0 +1,9 @@
+# Pasta interna do Godot (é recriada sozinha ao abrir o projeto)
+.godot/
+*.tmp
+
+# Jogo exportado (fica nos Releases do GitHub, não no código)
+build/
+*.zip
+*.pck
+*.exe
